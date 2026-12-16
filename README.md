@@ -62,7 +62,7 @@ sqlite3 data/abec_articles.sqlite "SELECT year, COUNT(*) FROM articles GROUP BY 
 
 ## Notas e Limitações
 
-- Base marcada em curadoria (`IN_CURATION`): `58` registros da edição de 2016 vieram sem lista de autores preenchida na extração original (`authors: []`) e estão em revisão contra os PDFs.
+- Base marcada em curadoria (`IN_CURATION`): `58` registros das edições de `2013–2016` (`2013: 22`, `2014: 10`, `2015: 13`, `2016: 13`) vieram sem autoria preenchida nas páginas OJS originais (`authors: []`) e estão em revisão documental.
 - Contém 257 links diretos de PDF (`99,2%`) e 259 DOIs registrados no acervo.
 - Valores ausentes na origem permanecem vazios/`null` até conferência documental.
 
