@@ -10,7 +10,7 @@
   "missing_doi_count": 0,
   "missing_abstract_count": 0,
   "notes": "Acervo de anais e reuniões científicas da ABEC Brasil (2013-2025) resgatados e padronizados no formato BRAN Org v1. Classificação Laranja (Em Curadoria) com extração realizada com sucesso via OJS e metadados em processo de saneamento contínuo.",
-  "last_audited_at": "2026-12-16T12:05:09.169326+00:00",
+  "last_audited_at": "2026-12-16T12:29:12.827165+00:00",
   "checksums": {
     "abec_articles.json": "95419dac877197d3fbd3010127176e3f30c2476e262b719b737fec1e27077064",
     "abec_articles.csv": "8a3f015a38bae0dcabe7c04f50b499d5041805df09d9974df0f3a7e3a803b415",
@@ -55,35 +55,24 @@
     "PERMALINK_URI": 0,
     "ORPHAN_UNIDENTIFIED": 0
   },
-  "last_audit_at": "2026-12-16T12:05:09.169326+00:00",
-  "trust_score": {
-    "score": 69,
-    "raw_score": 98.3,
-    "zone": "ORANGE",
-    "label": "Em Averiguação",
-    "breakdown": {
-      "schema_compliance": 25.0,
-      "historical_coverage": 30.0,
-      "traceability": 20.0,
-      "metadata_completeness": 13.3,
-      "preservation": 10.0
-    },
-    "caps_applied": [
-      "Base marcada em saneamento ativo (IN_CURATION, teto 69)"
-    ],
-    "calculated_at": "2026-12-16T12:05:09.177470+00:00"
-  },
+  "last_audit_at": "2026-12-16T12:29:12.827165+00:00",
   "score_history": [
     {
       "timestamp": "2026-12-16T12:05:09.169326+00:00",
       "score": 69,
       "zone": "ORANGE",
       "total_records": 259
+    },
+    {
+      "timestamp": "2026-12-16T12:29:12.827165+00:00",
+      "score": 68,
+      "zone": "ORANGE",
+      "total_records": 259
     }
   ],
   "audit_history": [
     {
-      "timestamp": "2026-12-16T12:05:09.169326+00:00",
+      "timestamp": "2026-12-16T12:29:12.827165+00:00",
       "auditor": "crona-bot[bot]",
       "total_records": 259,
       "total_checked": 0,
@@ -103,5 +92,32 @@
         "ORPHAN_UNIDENTIFIED": 0
       }
     }
-  ]
+  ],
+  "quality_diagnostics": {
+    "duplicate_ids_count": 0,
+    "empty_authors_count": 58,
+    "bad_encoding_count": 0,
+    "format_parity_ok": true,
+    "fts5_ok": true,
+    "pdf_coverage_rate": 0.9923,
+    "url_or_pdf_coverage_rate": 1.0,
+    "abstract_coverage_rate": 1.0
+  },
+  "maturity_score": {
+    "score": 68,
+    "raw_score": 98.9,
+    "zone": "ORANGE",
+    "label": "Em Curadoria",
+    "breakdown": {
+      "schema_and_uniqueness": 25.0,
+      "format_parity_and_hashes": 10.0,
+      "traceability_and_access": 20.0,
+      "bibliographic_completeness": 13.9,
+      "historical_coverage": 30.0
+    },
+    "caps_applied": [
+      "Base em revisão ativa de metadados (IN_CURATION, faixa laranja)"
+    ],
+    "calculated_at": "2026-12-16T12:29:12.837509+00:00"
+  }
 }
