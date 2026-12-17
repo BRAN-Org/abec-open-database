@@ -1,7 +1,7 @@
 # ABEC Meeting Open Database
 
 <p align="left">
-  <a href="https://doi.org/10.5281/zenodo.23595236"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.23595236.svg" alt="Zenodo DOI"></a> <a href="#resumo-técnico"><img src="https://img.shields.io/badge/Maturidade-68/100%20%E2%80%A2%20Em%20Curadoria-orange" alt="Maturidade"></a> <img src="https://img.shields.io/badge/Registros-259-blue" alt="Registros"> <a href="LICENSE"><img src="https://img.shields.io/badge/Licen%C3%A7a-CC_BY--NC--SA_4.0-lightgrey" alt="CC BY-NC-SA 4.0"></a>
+  <a href="https://doi.org/10.5281/zenodo.23595236"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.23595236.svg" alt="Zenodo DOI"></a> <a href="#resumo-técnico"><img src="https://img.shields.io/badge/Status-Em%20curadoria-orange" alt="Status"></a> <img src="https://img.shields.io/badge/Registros-259-blue" alt="Registros"> <a href="LICENSE"><img src="https://img.shields.io/badge/Licen%C3%A7a-CC_BY--NC--SA_4.0-lightgrey" alt="CC BY-NC-SA 4.0"></a>
 </p>
 
 Base de dados com os 259 trabalhos e resumos publicados nos anais do ABEC Meeting (2013–2025), evento anual da Associação Brasileira de Editores Científicos (ABEC Brasil).
@@ -15,7 +15,8 @@ Base de dados com os 259 trabalhos e resumos publicados nos anais do ABEC Meetin
 | **Fonte primária** | Portal de eventos da ABEC Brasil (https://abecbrasil.org.br/eventos) |
 | **Cobertura** | `2013–2025` — `13/13` edições/anos |
 | **Registros** | `259` artigos (`99.2%` com PDF/arquivo, `100.0%` com resumo) |
-| **Maturidade** | 🟠 **`68/100` — Em Curadoria** |
+| **Status** | 🟠 **Em curadoria** (`58` registros sem autor; CI: OK) |
+| **Completude** | Autores `77.6%` · Resumos `100.0%` · Keywords `76.4%` · PDF `99.2%` |
 | **Paridade de formatos** | 100% sincronizado (JSON, CSV e SQLite + FTS5) |
 | **Preservação** | Hash SHA-256 em [`provenance.json`](provenance.json) · Zenodo: [`10.5281/zenodo.23595236`](https://doi.org/10.5281/zenodo.23595236) |
 
